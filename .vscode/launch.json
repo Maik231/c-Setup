@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Clang C++26 Debug",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/build-clang-debug/MyProject",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopOnEntry": false,
+            "preLaunchTask": "CMake: Clang Debug Build",
+            "env": {
+                "ASAN_OPTIONS": "detect_leaks=0"
+            }
+        }
+    ]
+}
